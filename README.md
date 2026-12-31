@@ -1,0 +1,2 @@
+# GigCraft-AI-AI-Powered-Career-Recommendation-and-Gig-Creation-Platform-Fyp-
+GigCraft AI is an AI-powered career recommendation and freelance gig-generation platform that leverages NLP, Machine Learning, LLMs, and RAG to automate resume analysis, intelligent job matching, gig creation, pricing recommendations, and personalized career guidance. Built with the MERN stack and Python AI microservices.
