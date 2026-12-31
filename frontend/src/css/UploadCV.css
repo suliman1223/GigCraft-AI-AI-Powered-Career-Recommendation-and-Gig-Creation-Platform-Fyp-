@@ -1,0 +1,155 @@
+/* UPLOAD BOX */
+.upload-box {
+  width: 100%;
+}
+
+.upload-box.compact {
+  margin-top: 20px;
+}
+
+.drop-area {
+  border: 2px dashed #cbd5e1;
+  background: #f8fafc;
+  border-radius: 18px;
+  padding: 35px 25px;
+  text-align: center;
+  transition: 0.3s ease;
+}
+
+.drop-area:hover {
+  border-color: #2563eb;
+  background: #eff6ff;
+}
+
+.upload-icon {
+  width: 60px;
+  height: 60px;
+  background: #eff6ff;
+  color: #2563eb;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 15px;
+  border-radius: 50%;
+  font-size: 28px;
+}
+
+.drop-area h3 {
+  color: #1e293b;
+  margin-bottom: 8px;
+  font-size: 20px;
+}
+
+.drop-area p {
+  color: #64748b;
+  margin-bottom: 18px;
+}
+
+.choose-file-btn {
+  display: inline-block;
+  padding: 12px 22px;
+  background: #2563eb;
+  color: white;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.choose-file-btn:hover {
+  background: #1d4ed8;
+}
+
+.file-info {
+  margin-top: 18px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  padding: 14px;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.file-info span {
+  color: #64748b;
+  font-size: 14px;
+}
+
+.file-info strong {
+  color: #1e293b;
+  word-break: break-word;
+}
+
+.file-error {
+  margin-top: 10px;
+  color: #dc2626;
+  font-size: 14px;
+}
+
+.upload-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 18px;
+}
+
+.upload-main-btn,
+.extract-btn {
+  flex: 1;
+  padding: 13px 18px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 15px;
+  transition: 0.3s ease;
+}
+
+.upload-main-btn {
+  background: #2563eb;
+  color: white;
+  border: 1px solid #2563eb;
+}
+
+.upload-main-btn:hover {
+  background: #1d4ed8;
+}
+
+.extract-btn {
+  background: transparent;
+  color: #2563eb;
+  border: 1px solid #2563eb;
+}
+
+.extract-btn:hover {
+  background: #2563eb;
+  color: white;
+}
+
+.upload-main-btn:disabled,
+.extract-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.upload-note {
+  margin-top: 25px;
+  background: #f8fafc;
+  border-left: 4px solid #2563eb;
+  padding: 16px;
+  border-radius: 10px;
+}
+
+.upload-note h4 {
+  color: #1e293b;
+  margin-bottom: 6px;
+}
+
+.upload-note p {
+  color: #64748b;
+  line-height: 1.5;
+  font-size: 14px;
+}
+
+@media (max-width: 500px) {
+  .upload-actions {
+    flex-direction: column;
+  }
+}
